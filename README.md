@@ -105,6 +105,14 @@ Linear-Regression/
 └── requirements.txt
 ```
 
+## 📊 Model Evaluation
+
+Mean Squared Error (MSE) measures
+the average squared difference between
+actual and predicted values.
+
+Lower MSE indicates better predictions.
+
 ## 📚 Learning Outcomes
 
 - Learned the fundamentals of Linear Regression.
