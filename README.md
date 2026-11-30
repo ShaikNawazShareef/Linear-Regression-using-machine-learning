@@ -104,21 +104,42 @@ Linear-Regression/
 ├── README.md
 └── requirements.txt
 ```
-## 📊 Model Evaluation
 
-Mean Squared Error (MSE) measures
-the average squared difference between
-actual and predicted values.
+## 📈 Understanding Linear Regression
 
-Lower MSE indicates better predictions.
+Linear Regression is a supervised machine
+learning algorithm used to predict continuous
+numerical values.
 
-## 📊 Model Evaluation
+### Types of Linear Regression
 
-Mean Squared Error (MSE) measures
-the average squared difference between
-actual and predicted values.
+- Simple Linear Regression
+- Multiple Linear Regression
 
-Lower MSE indicates better predictions.
+### Important Concepts
+
+- Independent Variables
+- Dependent Variables
+- Regression Line
+- Mean Squared Error (MSE)
+- R-squared Score (R²)
+
+### Applications
+
+- House price prediction
+- Sales forecasting
+- Salary prediction
+- Stock trend analysis
+
+### Model Evaluation
+
+Linear Regression performance can be
+evaluated using:
+
+- Mean Squared Error (MSE)
+- Mean Absolute Error (MAE)
+- R-squared Score (R²)
+
 
 ## 📚 Learning Outcomes
 
