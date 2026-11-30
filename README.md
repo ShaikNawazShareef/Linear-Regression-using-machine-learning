@@ -146,8 +146,6 @@ evaluated using:
 - Learned the fundamentals of Linear Regression.
 - Understood training and testing data.
 - Practiced model training using Scikit-learn.
-- Learned prediction and model evaluation.
-- Gained practical experience with machine learning.
 
 ## 👨‍💻 Author
 
