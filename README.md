@@ -143,8 +143,9 @@ evaluated using:
 
 ## 📚 Learning Outcomes
 
-- Learned the fundamentals of Linear Regression.
-- Understood training and testing data.
+- Understanding Linear Regression.
+- Training a machine learning model.
+- Evaluating predictions using MSE and R².
 
 ## 🚀 Project Updates
 
