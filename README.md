@@ -146,6 +146,10 @@ evaluated using:
 - Learned the fundamentals of Linear Regression.
 - Understood training and testing data.
 
+## 🚀 Project Updates
+
+Improved project documentation and added learning resources.
+
 ## 👨‍💻 Author
 
 **Nawaz Shareef Shaik**
